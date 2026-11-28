@@ -1,35 +1,35 @@
-# Gym Yönetim ve Randevu Sistemi
+# Gym YÃ¶netim ve Randevu Sistemi
 
-Bu proje, Sakarya Üniversitesi Web Programlama dersi için geliştirilmiş, yapay zeka destekli bir spor salonu yönetim sistemidir.
+Bu proje, Sakarya Ãœniversitesi Web Programlama dersi iÃ§in geliÅŸtirilmiÅŸ, yapay zeka destekli bir spor salonu yÃ¶netim sistemidir.
 
-## Teknolojiler ve Araçlar
+## Teknolojiler ve AraÃ§lar
 
 * **Framework:** .NET 9.0
-* **Veritabanı:** MS SQL Server
-* **ORM:** Entity Framework Core (Code First Yaklaşımı)
-* **Kimlik Doğrulama:** ASP.NET Core Identity
-* **Nesne Eşleme:** AutoMapper
-* **Doğrulama:** FluentValidation
+* **VeritabanÄ±:** MS SQL Server
+* **ORM:** Entity Framework Core (Code First YaklaÅŸÄ±mÄ±)
+* **Kimlik DoÄŸrulama:** ASP.NET Core Identity
+* **Nesne EÅŸleme:** AutoMapper
+* **DoÄŸrulama:** FluentValidation
 * **Frontend:** ASP.NET Core MVC, Bootstrap 5, HTML5/CSS3
 * **Versiyon Kontrol:** Git
 
-## Özellikler
+## Ã–zellikler
 
-* **Yönetim Paneli:** Salon, Hizmet ve Eğitmen yönetimi.
-* **Randevu Sistemi:** Müsaitlik kontrolü ile çakışmasız randevu alma.
-* **AI Antrenör:** Google Gemini API ile kişiye özel program hazırlama.
-* **Raporlama:** REST API üzerinden yönetici raporları.
-* **Rol Yönetimi:** Admin, Trainer ve Member yetkilendirmeleri.
+* **YÃ¶netim Paneli:** Salon, Hizmet ve EÄŸitmen yÃ¶netimi.
+* **Randevu Sistemi:** MÃ¼saitlik kontrolÃ¼ ile Ã§akÄ±ÅŸmasÄ±z randevu alma.
+* **AI AntrenÃ¶r:** Google Gemini API ile kiÅŸiye Ã¶zel program hazÄ±rlama.
+* **Raporlama:** REST API Ã¼zerinden yÃ¶netici raporlarÄ±.
+* **Rol YÃ¶netimi:** Admin, Trainer ve Member yetkilendirmeleri.
 
-## Proje Klasör Yapısı
+## Proje KlasÃ¶r YapÄ±sÄ±
 
 * GymManagementSystem.Business
 * GymManagementSystem.DataAccess
 * GymManagementSystem.Entities
 * GymManagementSystem.WebUI
 
-##  Lisans ve Telif Hakkı
+##  Lisans ve Telif HakkÄ±
 
-**© 2025 [Eyüp Mutlu Erol] - Tüm Hakları Saklıdır.**
+**Â© 2025 [EyÃ¼p Mutlu Erol] - TÃ¼m HaklarÄ± SaklÄ±dÄ±r.**
 
-Bu proje, Sakarya Üniversitesi Web Programlama dersi kapsamında şahsi olarak geliştirilmiştir. Projenin kaynak kodlarının, tasarımının veya içeriğinin sahibinin yazılı izni olmaksızın kopyalanması, çoğaltılması veya ticari amaçla kullanılması yasaktır.
+Bu proje, Sakarya Ãœniversitesi Web Programlama dersi kapsamÄ±nda ÅŸahsi olarak geliÅŸtirilmiÅŸtir. Projenin kaynak kodlarÄ±nÄ±n, tasarÄ±mÄ±nÄ±n veya iÃ§eriÄŸinin sahibinin yazÄ±lÄ± izni olmaksÄ±zÄ±n kopyalanmasÄ±, Ã§oÄŸaltÄ±lmasÄ± veya ticari amaÃ§la kullanÄ±lmasÄ± yasaktÄ±r.
